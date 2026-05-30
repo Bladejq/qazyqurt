@@ -447,6 +447,7 @@ export const Home = () => {
             <footer className="bg-slate-950 text-slate-400 py-12 text-center text-sm border-t border-slate-900">
                 <p>© 2026 QAZYQURT STEM EDUCATION CENTER. Барлық құқықтар қорғалған.</p>
                 <p className="mt-2 text-slate-600 font-medium">Ауыл мектептеріне арналған инновациялық білім беру платформасы</p>
+                <p className="mt-2 text-slate-600 font-small">Email: suranovanurila1@gmail.com <br/> Телефон номер: +7 705 692 7222</p>
             </footer>
         </div>
     );
