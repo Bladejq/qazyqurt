@@ -448,6 +448,7 @@ export const Home = () => {
                 <p>© 2026 QAZYQURT STEM EDUCATION CENTER. Барлық құқықтар қорғалған.</p>
                 <p className="mt-2 text-slate-600 font-medium">Ауыл мектептеріне арналған инновациялық білім беру платформасы</p>
                 <p className="mt-2 text-slate-600 font-small">Email: suranovanurila1@gmail.com <br/> Телефон номер: +7 705 692 7222</p>
+                <p className="mt-2 text-slate-600 font-small">Web-әзірлеуші: Шерхан Нурназ <br/> Дизайнер: Адамбаев Мади, Нурмаганбет Аян <br/> Контент-менеджер: Нурсултан Куаныш</p>
             </footer>
         </div>
     );
